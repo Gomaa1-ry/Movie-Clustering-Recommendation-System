@@ -1,0 +1,5 @@
+Algorithm,Evaluated_Movies,Clusters,Evaluated_%,Full_Model_Coverage_%,Full_Model_Noise,Silhouette,Davies_Bouldin,Calinski_Harabasz
+K-Means,7686.0,30.0,70.74091,100.0,0.0,0.26147,1.50333,619.13635
+DBSCAN,7686.0,126.0,70.74091,75.60976,2650.0,0.32808,1.15943,283.16077
+Hierarchical,7686.0,150.0,70.74091,100.0,0.0,0.29134,1.16685,308.06296
+HDBSCAN,7686.0,142.0,70.74091,73.05108,2928.0,0.34824,1.14233,291.24478

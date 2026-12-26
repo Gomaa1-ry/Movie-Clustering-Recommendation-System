@@ -1,0 +1,5 @@
+K,Feature,Valid_Movies,Global_Similarity,Within_Cluster_Similarity,Similarity_Ratio
+6,Overview,10861,0.007341,0.00885,1.205428
+30,Overview,10861,0.007341,0.010688,1.4558
+6,Keywords,9207,0.004015,0.006372,1.587174
+30,Keywords,9207,0.004015,0.010077,2.51001

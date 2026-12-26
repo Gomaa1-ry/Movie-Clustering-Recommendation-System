@@ -1,0 +1,21 @@
+Cluster,Movies,Top Genres,Top Keywords,Representative Movies,Popular Movies,Mean Membership
+11,713,"Comedy (100.0%), Mystery (0.1%)","stand-up (4.9%), woman director (4.9%), stand ...",In questo mondo di ladri | The Man Who Sued Go...,Eddie Izzard: Glorious | Sex Tape | Ted 2,0.966086
+9,712,Drama (100.0%),"independent film (8.8%), woman director (8.6%)...",Infamous | Annapolis | L'Ivresse du pouvoir,Fight Club | American Beauty | One Flew Over t...,0.985054
+95,334,"Comedy (100.0%), Drama (100.0%), Romance (100.0%)","woman director (7.2%), sex (6.6%), independent...",Life or Something Like It | Stage Beauty | Lit...,Forrest Gump | Silver Linings Playbook | (500)...,0.545027
+51,314,"Drama (100.0%), Romance (100.0%)","based on novel (7.6%), independent film (7.0%)...",The Sleeping Dictionary | My Name Is Joe | Far...,Fifty Shades of Grey | The Notebook | Brooklyn,0.621736
+57,301,"Romance (100.0%), Comedy (100.0%)","woman director (7.3%), sex (6.6%), romantic co...",Someone Like You... | The Wedding Singer | Bea...,Bridget Jones: The Edge of Reason | Just Go Wi...,0.590764
+64,297,"Horror (100.0%), Thriller (100.0%)","murder (5.4%), serial killer (4.4%), psychopat...",The Gravedancers | Hellraiser: Hellworld | Mad...,The Conjuring | It Follows | The Purge: Anarchy,0.5615
+61,286,"Comedy (100.0%), Drama (100.0%)","independent film (13.6%), woman director (3.5%...",The Banger Sisters | Saint-Jacques... La Mecqu...,Birdman | The Grand Budapest Hotel | The Big S...,0.640713
+7,253,Horror (100.0%),"murder (5.5%), sequel (4.3%), supernatural (4....",Leprechaun in the Hood | Wishmaster 4: The Pro...,Ouija | Maggie | Sinister 2,0.540074
+13,252,Documentary (100.0%),"woman director (4.4%), sport (3.2%), documenta...",Hungry For Change | Expelled: No Intelligence ...,Bowling for Columbine | Inside Job | Fahrenhei...,0.580392
+53,163,"Thriller (100.0%), Drama (100.0%)","suspense (6.1%), woman director (6.1%), indepe...",Nothing But the Truth | The Machinist | Margin...,Bridge of Spies | Room | Argo,0.573985
+123,142,"Thriller (100.0%), Crime (100.0%), Drama (100.0%)","murder (7.0%), police (4.9%), hostage (4.2%), ...",Out of Time | Pars vite et reviens tard | Laye...,Nightcrawler | The Usual Suspects | Jack Reacher,0.638758
+40,109,"Crime (100.0%), Drama (100.0%)","prison (10.1%), independent film (6.4%), suspe...",I.D. | 12 Angry Men | Belly,The Shawshank Redemption | The Godfather | Cat...,0.711564
+60,108,"Thriller (100.0%), Action (100.0%)","terrorist (9.3%), revenge (7.4%), prison (4.6%...",The Art of War II: Betrayal | Out for a Kill |...,John Wick | The Bourne Legacy | Die Hard,0.553718
+109,106,"Horror (100.0%), Mystery (100.0%), Thriller (1...","murder (11.3%), suspense (6.6%), supernatural ...",Breathing Room | The Grudge | Sorority Row,Sinister | The Ring | I Know What You Did Last...,0.649895
+31,105,"Family (100.0%), Comedy (100.0%)","sport (14.3%), holiday (8.6%), puppy (5.7%), b...",Larger Than Life | Casper: A Spirited Beginnin...,Love the Coopers | Mr. Popper's Penguins | Lic...,0.676308
+144,100,"Drama (100.0%), Action (100.0%), Crime (100.0%)","robbery (5.0%), violence (4.0%), assassin (4.0...",In Too Deep | Last Man Standing | Get Carter,The Dark Knight | Drive | A Most Violent Year,0.705753
+124,96,"Action (100.0%), Crime (100.0%), Thriller (100...","revenge (9.4%), assassin (7.3%), undercover (6...",Shade | The Boondock Saints | The Shepherd: Bo...,Furious 7 | Taken 3 | Kill Bill: Vol. 2,0.654915
+55,95,"Comedy (100.0%), Horror (100.0%)","zombies (13.7%), vampire (8.4%), gore (6.3%), ...",Black Sheep | Bride of Chucky | Transylmania,Zombieland | Shaun of the Dead | Scouts Guide ...,0.549273
+8,93,Thriller (100.0%),"sex (6.5%), woman director (6.5%), suspense (5...",Live! | Jinn | 96 heures,The Loft | Beyond the Reach | The Captive,0.604992
+106,73,"Drama (100.0%), Horror (100.0%), Thriller (100...","supernatural (6.8%), suspense (6.8%), sex (5.5...",Thr3e | Vinyan | The Reef,Psycho | Knock Knock | The Exorcist,0.684143
